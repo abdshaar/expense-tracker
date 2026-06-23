@@ -1,0 +1,103 @@
+PROJECT: EXPENSE TRACKER
+========================
+
+PROJECT DESCRIPTION
+-------------------
+A simple, beginner-friendly expense tracker web application that allows users to:
+- Add new expenses with a title and amount
+- View all expenses in a list format
+- Delete individual expenses
+- See the total of all expenses
+- Persist expenses using browser localStorage
+- Restore expenses after page reload
+
+TECHNICAL STACK
+---------------
+- Frontend Framework: Vite (build tool)
+- Language: Vanilla JavaScript (ES6+)
+- Markup: HTML5
+- Styling: CSS3
+- Storage: Browser LocalStorage API
+- No frameworks or libraries (no React, Vue, Angular, etc.)
+
+DEVELOPMENT RULES
+-----------------
+1. Keep code simple and readable for beginners
+2. Use meaningful variable and function names
+3. Add comments for complex logic
+4. Follow consistent code formatting
+5. Implement features one at a time
+6. Test each feature before moving to the next
+7. Commit after each completed feature
+8. Use semantic commit messages
+
+AGENT INSTRUCTIONS
+------------------
+1. Work Feature by Feature
+   - Implement one feature completely before moving to the next
+   - Test the feature in the browser
+   - Make sure localStorage persistence works if applicable
+
+2. Code Quality
+   - Keep functions small and focused (Single Responsibility Principle)
+   - Use descriptive names for variables and functions
+   - Add JSDoc comments for functions
+   - Keep code readable and maintainable
+
+3. Git Workflow
+   - After each completed feature, run: git add .
+   - Create meaningful commit message: git commit -m "Feature: description"
+   - Push commits to the GitHub repository
+
+4. Documentation
+   - Update README.md as features are completed
+   - Keep comments in code clear and helpful
+   - Document any custom functions or complex logic
+
+5. Testing Approach
+   - Test basic functionality (add, display, delete)
+   - Test persistence (reload page and verify data)
+   - Test edge cases (empty input, negative amounts)
+   - Test responsive design on different screen sizes
+
+FEATURES TO IMPLEMENT (Priority Order)
+--------------------------------------
+MUST HAVE:
+1. Add Expense - Form to input title and amount
+2. Display Expenses - Show expenses in a list
+3. Delete Expense - Remove expense from list
+4. Display Total - Calculate and show sum of expenses
+
+SHOULD HAVE:
+5. LocalStorage Persistence - Save expenses to browser storage
+6. Data Restoration - Load expenses on page reload
+
+COULD HAVE:
+7. Expense Categories - Add category selection
+8. Responsive Design - Improve mobile experience
+
+PROJECT STRUCTURE
+-----------------
+expense-tracker/
+├── index.html          # Main HTML file
+├── src/
+│   ├── main.js        # Application logic
+│   └── styles.css     # Application styles
+├── documents/
+│   ├── instructions_agent.txt
+│   ├── conversation.txt
+│   └── README.md
+├── package.json       # Project dependencies
+├── vite.config.js     # Vite configuration
+└── .gitignore         # Git ignore file
+
+SUBMISSION CHECKLIST
+--------------------
+✓ All MUST features implemented
+✓ SHOULD features implemented
+✓ Clean project structure
+✓ No unnecessary files
+✓ README.md complete
+✓ Documentation present
+✓ All commits pushed to GitHub
+✓ Code is readable and well-commented
